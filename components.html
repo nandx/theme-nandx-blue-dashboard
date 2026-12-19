@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Katalog komponen UI siap pakai — NandX Blue Dashboard.">
+  <title>Komponen UI — NandX Blue Dashboard</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <div class="sidebar-backdrop" data-sidebar-backdrop aria-hidden="true"></div>
+
+    <aside class="sidebar" data-sidebar aria-label="Navigasi utama">
+      <div class="sidebar-header">
+        <a href="index.html" class="brand" aria-label="NandX Blue Dashboard">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"></rect><rect x="14" y="3" width="7" height="5" rx="1.5"></rect><rect x="14" y="12" width="7" height="9" rx="1.5"></rect><rect x="3" y="16" width="7" height="5" rx="1.5"></rect></svg>
+          </span>
+          <span class="brand-text">NandX<span>Blue</span></span>
+        </a>
+        <button type="button" class="sidebar-close" data-sidebar-close aria-label="Tutup menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div>
+          <p class="nav-group-label">Menu Utama</p>
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg><span>Overview</span></a></li>
+            <li><a href="analytics.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg><span>Analitik</span></a></li>
+            <li><a href="users.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg><span>Pengguna</span></a></li>
+            <li><a href="products.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg><span>Produk</span></a></li>
+            <li><a href="orders.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg><span>Pesanan</span><span class="nav-badge">12</span></a></li>
+            <li><a href="invoice.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg><span>Invoice</span></a></li>
+            <li><a href="calendar.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg><span>Kalender</span></a></li>
+            <li><a href="pricing.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg><span>Paket &amp; Harga</span></a></li>
+            <li>
+              <button type="button" class="nav-link nav-toggle" data-submenu-toggle aria-expanded="false" aria-controls="submenuLaporan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                <span>Laporan</span>
+                <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+              <ul class="nav-submenu" id="submenuLaporan">
+                <li>
+                  <button type="button" class="nav-link nav-toggle" data-submenu-toggle aria-expanded="false" aria-controls="submenuPenjualan">
+                    <span>Penjualan</span>
+                    <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                  </button>
+                  <ul class="nav-submenu nav-submenu-l2" id="submenuPenjualan">
+                    <li><a href="analytics.html" class="nav-link"><span>Harian</span></a></li>
+                    <li><a href="orders.html" class="nav-link"><span>Bulanan</span></a></li>
+                    <li><a href="analytics.html" class="nav-link"><span>Tahunan</span></a></li>
+                  </ul>
+                </li>
+                <li><a href="users.html" class="nav-link"><span>Pelanggan</span></a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <p class="nav-group-label">Kolaborasi</p>
+          <ul class="nav-list">
+            <li><a href="messages.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg><span>Pesan / Inbox</span></a></li>
+            <li><a href="kanban.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="18" rx="1"></rect><rect x="10" y="3" width="6" height="12" rx="1"></rect><rect x="17" y="3" width="4" height="15" rx="1"></rect></svg><span>Kanban Tugas</span></a></li>
+            <li><a href="files.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg><span>File Manager</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="nav-group-label">Akun &amp; Sistem</p>
+          <ul class="nav-list">
+            <li><a href="roles.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg><span>Role &amp; Permission</span></a></li>
+            <li><a href="logs.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg><span>Audit Log</span></a></li>
+            <li><a href="components.html" class="nav-link active" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg><span>Komponen UI</span></a></li>
+            <li><a href="blank.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline></svg><span>Blank Starter</span></a></li>
+            <li><a href="profile.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg><span>Profil Saya</span></a></li>
+            <li><a href="notifications.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg><span>Notifikasi</span><span class="nav-badge">2</span></a></li>
+            <li><a href="settings.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4"></path></svg><span>Pengaturan</span></a></li>
+            <li><a href="help.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg><span>Bantuan &amp; FAQ</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="nav-group-label">Autentikasi &amp; Error</p>
+          <ul class="nav-list">
+            <li><a href="login.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path><polyline points="10 17 15 12 10 7"></polyline><line x1="15" y1="12" x2="3" y2="12"></line></svg><span>Login</span></a></li>
+            <li><a href="register.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><line x1="20" y1="8" x2="20" y2="14"></line><line x1="23" y1="11" x2="17" y2="11"></line></svg><span>Register</span></a></li>
+            <li><a href="forgot-password.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"></circle><path d="M21 2l-9.6 9.6"></path><path d="M15.5 7.5l3 3L22 7l-3-3"></path></svg><span>Lupa Sandi</span></a></li>
+            <li><a href="reset-password.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg><span>Reset Sandi</span></a></li>
+            <li><a href="404.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg><span>Error 404</span></a></li>
+            <li><a href="500.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"></rect><rect x="2" y="14" width="20" height="8" rx="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg><span>Error 500</span></a></li>
+            <li><a href="maintenance.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg><span>Maintenance</span></a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="upgrade-card">
+          <p class="upgrade-card-title">Ringkasan Bulanan</p>
+          <p class="upgrade-card-text">Laporan performa bulan ini siap diunduh dalam format CSV atau PDF.</p>
+          <button type="button" class="btn btn-primary btn-sm btn-full" data-toast="Menyiapkan laporan bulanan...">Unduh Laporan</button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-wrapper">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="menu-toggle" data-sidebar-open aria-label="Buka menu navigasi" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input type="search" class="search-input" placeholder="Cari komponen UI..." aria-label="Cari komponen UI">
+          </div>
+        </div>
+        <div class="topbar-right">
+          <div class="dropdown" data-dropdown>
+            <button type="button" class="profile-btn" data-dropdown-toggle aria-expanded="false" aria-label="Menu profil pengguna">
+              <span class="avatar" aria-hidden="true">AN</span>
+              <span class="profile-meta"><span class="profile-name">Andi Nugroho</span><span class="profile-role">Administrator</span></span>
+              <svg class="profile-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="dropdown-menu" role="menu">
+              <a href="settings.html" class="dropdown-item" role="menuitem">Profil Saya</a>
+              <a href="settings.html" class="dropdown-item" role="menuitem">Pengaturan</a>
+              <div class="dropdown-divider"></div>
+              <a href="login.html" class="dropdown-item dropdown-item-danger" role="menuitem">Keluar</a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="page-header">
+          <div>
+            <h1 class="page-title">Komponen UI</h1>
+            <p class="page-subtitle">Kumpulan elemen antarmuka dasar NandX Blue Dashboard yang siap digunakan kembali.</p>
+          </div>
+        </section>
+
+        <!-- Buttons & Badges -->
+        <section class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div><h2 class="card-title">Tombol (Buttons)</h2><p class="card-subtitle">Variasi tombol utama, sekunder, outline, dan ukuran kecil</p></div>
+            </div>
+            <div class="card-body stack-md">
+              <div class="flex-wrap">
+                <button type="button" class="btn btn-primary" data-toast="Tombol Primary diklik">Primary</button>
+                <button type="button" class="btn btn-secondary">Secondary</button>
+                <button type="button" class="btn btn-outline-primary">Outline</button>
+                <button type="button" class="btn btn-ghost">Ghost</button>
+                <button type="button" class="btn btn-danger">Danger</button>
+              </div>
+              <div class="flex-wrap">
+                <button type="button" class="btn btn-primary btn-sm">Small Primary</button>
+                <button type="button" class="btn btn-secondary btn-sm">Small Secondary</button>
+                <button type="button" class="btn btn-primary" data-modal-open="demoModal">Buka Modal</button>
+                <div class="dropdown" data-dropdown>
+                  <button type="button" class="btn btn-secondary" data-dropdown-toggle aria-expanded="false">
+                    Dropdown Aksi
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </button>
+                  <div class="dropdown-menu" role="menu">
+                    <button type="button" class="dropdown-item" role="menuitem" data-toast="Aksi Lihat Detail dipilih.">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                      Lihat Detail
+                    </button>
+                    <button type="button" class="dropdown-item" role="menuitem" data-toast="Aksi Ekspor PDF dipilih.">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                      Ekspor PDF
+                    </button>
+                    <div class="dropdown-divider"></div>
+                    <button type="button" class="dropdown-item dropdown-item-danger" role="menuitem" data-toast="Aksi Hapus dipilih.">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path></svg>
+                      Hapus Data
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div><h2 class="card-title">Badge Status</h2><p class="card-subtitle">Label ringkas untuk menandai status data</p></div>
+            </div>
+            <div class="card-body">
+              <div class="flex-wrap">
+                <span class="badge badge-primary">Primary</span>
+                <span class="badge badge-success">Selesai</span>
+                <span class="badge badge-warning">Menunggu</span>
+                <span class="badge badge-danger">Dibatalkan</span>
+                <span class="badge badge-info">Diproses</span>
+                <span class="badge badge-neutral">Netral</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Alerts -->
+        <section class="card">
+          <div class="card-header">
+            <div><h2 class="card-title">Notifikasi Inline (Alerts)</h2><p class="card-subtitle">Pesan informasi, sukses, peringatan, dan error</p></div>
+          </div>
+          <div class="card-body stack-sm">
+            <div class="alert alert-info" role="status">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+              <span><strong>Info:</strong> Pembaruan sistem dijadwalkan pada hari Minggu pukul 02.00 WIB.</span>
+            </div>
+            <div class="alert alert-success" role="status">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>Berhasil:</strong> Semua perubahan pengaturan telah disimpan.</span>
+            </div>
+            <div class="alert alert-warning" role="alert">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+              <span><strong>Peringatan:</strong> Kapasitas penyimpanan Anda telah mencapai 85%.</span>
+            </div>
+            <div class="alert alert-danger" role="alert">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>
+              <span><strong>Gagal:</strong> Tidak dapat terhubung ke server pembayaran. Silakan coba lagi.</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Form Elements & Tabs -->
+        <section class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div><h2 class="card-title">Elemen Form</h2><p class="card-subtitle">Input teks, select, textarea, dan checkbox</p></div>
+            </div>
+            <div class="card-body">
+              <form class="stack-md" data-demo-form data-demo-message="Contoh form berhasil dikirim.">
+                <div class="form-group">
+                  <label class="form-label" for="demoName">Nama Lengkap</label>
+                  <input type="text" id="demoName" class="form-input" placeholder="Masukkan nama lengkap">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" id="demoSelectLabel">Kategori</label>
+                  <div class="custom-select" data-custom-select>
+                    <input type="hidden" name="kategori" value="">
+                    <button type="button" class="custom-select-trigger" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="demoSelectLabel">
+                      <span class="custom-select-value is-placeholder">Pilih kategori...</span>
+                      <svg class="custom-select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                      </svg>
+                    </button>
+                    <ul class="custom-select-menu" role="listbox" aria-labelledby="demoSelectLabel">
+                      <li>
+                        <button type="button" class="custom-select-option" role="option" aria-selected="false" data-value="umum">
+                          <span>Umum</span>
+                          <svg class="custom-select-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        </button>
+                      </li>
+                      <li>
+                        <button type="button" class="custom-select-option" role="option" aria-selected="false" data-value="teknis">
+                          <span>Teknis</span>
+                          <svg class="custom-select-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        </button>
+                      </li>
+                      <li>
+                        <button type="button" class="custom-select-option" role="option" aria-selected="false" data-value="penjualan">
+                          <span>Penjualan</span>
+                          <svg class="custom-select-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        </button>
+                      </li>
+                      <li>
+                        <button type="button" class="custom-select-option" role="option" aria-selected="false" data-value="dukungan">
+                          <span>Dukungan Pelanggan</span>
+                          <svg class="custom-select-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        </button>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" id="demoSearchSelectLabel">Kota Tujuan (Search Dropdown)</label>
+                  <div class="custom-select" data-search-select>
+                    <input type="hidden" name="kota" value="">
+                    <button type="button" class="custom-select-trigger" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="demoSearchSelectLabel">
+                      <span class="custom-select-value is-placeholder">Cari &amp; pilih kota...</span>
+                      <svg class="custom-select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="custom-select-menu">
+                      <div class="select-search-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        <input type="search" class="select-search-input" placeholder="Ketik nama kota..." aria-label="Cari kota">
+                      </div>
+                      <ul style="list-style:none;margin:0;padding:0.25rem 0 0;" role="listbox" aria-labelledby="demoSearchSelectLabel">
+                        <li><button type="button" class="custom-select-option" role="option" aria-selected="false" data-value="jakarta"><span>Jakarta</span><svg class="custom-select-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg></button></li>
+                        <li><button type="button" class="custom-select-option" role="option" aria-selected="false" data-value="bandung"><span>Bandung</span><svg class="custom-select-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg></button></li>
+                        <li><button type="button" class="custom-select-option" role="option" aria-selected="false" data-value="surabaya"><span>Surabaya</span><svg class="custom-select-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg></button></li>
+                        <li><button type="button" class="custom-select-option" role="option" aria-selected="false" data-value="yogyakarta"><span>Yogyakarta</span><svg class="custom-select-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg></button></li>
+                        <li><button type="button" class="custom-select-option" role="option" aria-selected="false" data-value="semarang"><span>Semarang</span><svg class="custom-select-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg></button></li>
+                        <li><button type="button" class="custom-select-option" role="option" aria-selected="false" data-value="medan"><span>Medan</span><svg class="custom-select-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg></button></li>
+                        <li><button type="button" class="custom-select-option" role="option" aria-selected="false" data-value="denpasar"><span>Denpasar</span><svg class="custom-select-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg></button></li>
+                      </ul>
+                      <div class="select-empty">Tidak ada hasil ditemukan.</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" id="demoMultiSelectLabel">Label / Tag (Multiple Selector)</label>
+                  <div class="custom-select" data-multi-select data-placeholder="Pilih satu atau lebih tag...">
+                    <input type="hidden" name="tags" value="">
+                    <button type="button" class="custom-select-trigger multi-select-trigger" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="demoMultiSelectLabel">
+                      <span class="multi-select-chips">
+                        <span class="custom-select-value is-placeholder">Pilih satu atau lebih tag...</span>
+                      </span>
+                      <svg class="custom-select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="custom-select-menu">
+                      <div class="select-search-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        <input type="search" class="select-search-input" placeholder="Cari tag..." aria-label="Cari tag">
+                      </div>
+                      <ul style="list-style:none;margin:0;padding:0.25rem 0 0;" role="listbox" aria-multiselectable="true" aria-labelledby="demoMultiSelectLabel">
+                        <li><button type="button" class="custom-select-option selected" role="option" aria-selected="true" data-value="prioritas"><span class="option-label-group"><span class="select-option-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg></span><span class="option-text">Prioritas</span></span></button></li>
+                        <li><button type="button" class="custom-select-option selected" role="option" aria-selected="true" data-value="marketing"><span class="option-label-group"><span class="select-option-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg></span><span class="option-text">Marketing</span></span></button></li>
+                        <li><button type="button" class="custom-select-option" role="option" aria-selected="false" data-value="penjualan"><span class="option-label-group"><span class="select-option-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg></span><span class="option-text">Penjualan</span></span></button></li>
+                        <li><button type="button" class="custom-select-option" role="option" aria-selected="false" data-value="teknis"><span class="option-label-group"><span class="select-option-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg></span><span class="option-text">Teknis</span></span></button></li>
+                        <li><button type="button" class="custom-select-option" role="option" aria-selected="false" data-value="keuangan"><span class="option-label-group"><span class="select-option-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg></span><span class="option-text">Keuangan</span></span></button></li>
+                      </ul>
+                      <div class="select-empty">Tidak ada tag ditemukan.</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" id="demoDateLabel">Tanggal</label>
+                  <div class="date-picker" data-date-picker>
+                    <input type="hidden" name="tanggal" value="">
+                    <button type="button" class="date-picker-trigger" data-placeholder="Pilih tanggal..." aria-haspopup="dialog" aria-expanded="false" aria-labelledby="demoDateLabel">
+                      <span class="date-picker-value is-placeholder">Pilih tanggal...</span>
+                      <svg class="date-picker-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                      </svg>
+                    </button>
+                    <div class="date-picker-popover" role="dialog" aria-label="Pilih tanggal"></div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="demoNotes">Catatan</label>
+                  <textarea id="demoNotes" class="form-textarea" placeholder="Tulis pesan singkat..."></textarea>
+                </div>
+                <div class="form-group">
+                  <span class="form-label" id="demoRadioLabel">Prioritas Pengiriman</span>
+                  <div class="radio-group" role="radiogroup" aria-labelledby="demoRadioLabel">
+                    <label class="radio-option">
+                      <input type="radio" name="prioritas" value="reguler" checked>
+                      <span class="radio-mark" aria-hidden="true"></span>
+                      <span>Reguler</span>
+                    </label>
+                    <label class="radio-option">
+                      <input type="radio" name="prioritas" value="ekspres">
+                      <span class="radio-mark" aria-hidden="true"></span>
+                      <span>Ekspres</span>
+                    </label>
+                    <label class="radio-option">
+                      <input type="radio" name="prioritas" value="sameday">
+                      <span class="radio-mark" aria-hidden="true"></span>
+                      <span>Same Day</span>
+                    </label>
+                  </div>
+                </div>
+                <label class="form-check">
+                  <input type="checkbox" checked>
+                  <span>Saya menyetujui syarat dan ketentuan penggunaan</span>
+                </label>
+                <div>
+                  <button type="submit" class="btn btn-primary">Kirim Form</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="card" data-tab-scope>
+            <div class="card-header">
+              <div><h2 class="card-title">Progress &amp; Tab</h2><p class="card-subtitle">Contoh komponen progres dan perpindahan tab</p></div>
+            </div>
+            <div class="card-body stack-md">
+              <div class="progress-list">
+                <div>
+                  <div class="progress-header"><span class="progress-label">Progres Proyek</span><span class="progress-value">72%</span></div>
+                  <div class="progress-track"><div class="progress-bar" style="width: 72%;"></div></div>
+                </div>
+                <div>
+                  <div class="progress-header"><span class="progress-label">Target Kuartal</span><span class="progress-value">90%</span></div>
+                  <div class="progress-track"><div class="progress-bar progress-bar-success" style="width: 90%;"></div></div>
+                </div>
+              </div>
+
+              <div class="settings-tabs" data-tabs role="tablist">
+                <button type="button" class="settings-tab-btn active" data-tab-target="compTab1" role="tab" aria-selected="true">Ringkasan</button>
+                <button type="button" class="settings-tab-btn" data-tab-target="compTab2" role="tab" aria-selected="false">Detail</button>
+                <button type="button" class="settings-tab-btn" data-tab-target="compTab3" role="tab" aria-selected="false">Catatan</button>
+              </div>
+              <div id="compTab1" class="tab-panel active"><p class="form-hint">Ini adalah konten tab <strong>Ringkasan</strong>. Gunakan atribut <code>data-tabs</code> dan <code>data-tab-target</code> untuk membuat tab interaktif tanpa kode tambahan.</p></div>
+              <div id="compTab2" class="tab-panel"><p class="form-hint">Ini adalah konten tab <strong>Detail</strong>. Desain tetap ringan dengan garis bawah biru saat aktif.</p></div>
+              <div id="compTab3" class="tab-panel"><p class="form-hint">Ini adalah konten tab <strong>Catatan</strong>. Aman diakses menggunakan keyboard dan responsif di layar kecil.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Stage 1: Input Validation, Addons, Toggle Switch, Date Range, Dropzone -->
+        <section class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div><h2 class="card-title">Input Validasi &amp; Addon</h2><p class="card-subtitle">Prefix/suffix, toggle kata sandi, serta state valid &amp; error</p></div>
+            </div>
+            <div class="card-body stack-md">
+              <div class="form-group">
+                <label class="form-label" for="addonPrice">Harga Produk</label>
+                <div class="input-group">
+                  <span class="input-addon input-addon-prefix">Rp</span>
+                  <input type="text" id="addonPrice" class="form-input has-prefix has-suffix" value="1.250.000">
+                  <span class="input-addon input-addon-suffix">/bln</span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="addonPass">Kata Sandi</label>
+                <div class="input-password-wrap">
+                  <input type="password" id="addonPass" class="form-input" value="Rahasia123!">
+                  <button type="button" class="password-toggle-btn" data-password-toggle aria-label="Tampilkan kata sandi" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                  </button>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="validEmail">Email (Valid)</label>
+                <input type="email" id="validEmail" class="form-input is-valid" value="andi@nandx.id">
+                <p class="form-feedback form-feedback-success">Format email sudah sesuai dan tersedia.</p>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="invalidCode">Kode Kupon (Error)</label>
+                <input type="text" id="invalidCode" class="form-input is-invalid" value="PROMO99">
+                <p class="form-feedback form-feedback-danger">Kode kupon sudah kedaluwarsa atau tidak valid.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div><h2 class="card-title">Date Range, Upload &amp; Switch</h2><p class="card-subtitle">Rentang tanggal, unggah file drag &amp; drop, dan sakelar toggle</p></div>
+            </div>
+            <div class="card-body stack-md">
+              <div class="form-group">
+                <span class="form-label">Rentang Tanggal (Date Range Picker)</span>
+                <div class="date-range-group">
+                  <div class="date-picker" data-date-picker>
+                    <input type="hidden" name="tanggal_mulai" value="2026-12-01">
+                    <button type="button" class="date-picker-trigger" data-placeholder="Dari tanggal..." aria-haspopup="dialog" aria-expanded="false">
+                      <span class="date-picker-value is-placeholder">Dari tanggal...</span>
+                      <svg class="date-picker-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                    </button>
+                    <div class="date-picker-popover" role="dialog" aria-label="Pilih tanggal mulai"></div>
+                  </div>
+                  <span class="date-range-sep">s/d</span>
+                  <div class="date-picker" data-date-picker>
+                    <input type="hidden" name="tanggal_akhir" value="2026-12-19">
+                    <button type="button" class="date-picker-trigger" data-placeholder="Sampai tanggal..." aria-haspopup="dialog" aria-expanded="false">
+                      <span class="date-picker-value is-placeholder">Sampai tanggal...</span>
+                      <svg class="date-picker-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                    </button>
+                    <div class="date-picker-popover" role="dialog" aria-label="Pilih tanggal akhir"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <span class="form-label">File Upload / Dropzone</span>
+                <div>
+                  <div class="dropzone" data-dropzone role="button" tabindex="0" aria-label="Area unggah file">
+                    <input type="file" multiple aria-label="Pilih file untuk diunggah">
+                    <div class="dropzone-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                    </div>
+                    <p class="dropzone-title"><span>Klik untuk unggah</span> atau tarik file ke sini</p>
+                    <p class="dropzone-hint">PNG, JPG, PDF hingga 10 MB</p>
+                  </div>
+                  <ul class="file-list" data-file-list></ul>
+                </div>
+              </div>
+
+              <div class="switch-row">
+                <div>
+                  <p class="switch-title">Mode Pemeliharaan</p>
+                  <p class="switch-desc">Contoh komponen toggle switch aktif/nonaktif.</p>
+                </div>
+                <label class="switch" aria-label="Mode pemeliharaan">
+                  <input type="checkbox" checked>
+                  <span class="switch-slider"></span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Stage 2: Breadcrumb, Stepper, Tooltip -->
+        <section class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div><h2 class="card-title">Breadcrumb &amp; Tooltip</h2><p class="card-subtitle">Navigasi lokasi halaman dan petunjuk singkat saat hover</p></div>
+            </div>
+            <div class="card-body stack-md">
+              <nav aria-label="Breadcrumb">
+                <ol class="breadcrumb">
+                  <li class="breadcrumb-item"><a href="index.html">Overview</a></li>
+                  <li class="breadcrumb-item"><a href="orders.html">Pesanan</a></li>
+                  <li class="breadcrumb-item active" aria-current="page">Detail #NX-2048</li>
+                </ol>
+              </nav>
+              <div class="flex-wrap">
+                <span class="tooltip-wrap">
+                  <button type="button" class="btn btn-secondary btn-sm">Arahkan kursor (Tooltip)</button>
+                  <span class="tooltip-text" role="tooltip">Informasi singkat muncul di atas</span>
+                </span>
+                <span class="tooltip-wrap">
+                  <button type="button" class="btn-icon-sm" aria-label="Unduh data">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                  </button>
+                  <span class="tooltip-text" role="tooltip">Unduh CSV</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div><h2 class="card-title">Stepper</h2><p class="card-subtitle">Indikator alur pengisian multi-langkah</p></div>
+            </div>
+            <div class="card-body">
+              <div class="stepper" role="list" aria-label="Tahapan proses">
+                <div class="step is-done" role="listitem">
+                  <span class="step-circle" aria-hidden="true">&#10003;</span>
+                  <span class="step-label">Data Diri</span>
+                </div>
+                <span class="step-line is-done" aria-hidden="true"></span>
+                <div class="step is-active" role="listitem" aria-current="step">
+                  <span class="step-circle">2</span>
+                  <span class="step-label">Pembayaran</span>
+                </div>
+                <span class="step-line" aria-hidden="true"></span>
+                <div class="step" role="listitem">
+                  <span class="step-circle">3</span>
+                  <span class="step-label">Selesai</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Stage 2: Accordion, Empty State, Skeleton & Spinner -->
+        <section class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div><h2 class="card-title">Accordion / Collapse</h2><p class="card-subtitle">Panel informasi yang dapat dibuka dan dilipat</p></div>
+            </div>
+            <div class="card-body">
+              <div class="accordion" data-accordion>
+                <div class="accordion-item">
+                  <button type="button" class="accordion-trigger" aria-expanded="true" aria-controls="accPanel1">
+                    <span>Bagaimana cara mengganti warna tema biru?</span>
+                    <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </button>
+                  <div class="accordion-panel open" id="accPanel1">
+                    Ubah nilai CSS variable <code>--color-primary</code> dan <code>--color-sidebar-bg</code> di file <code>assets/css/tokens.css</code>.
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="accPanel2">
+                    <span>Apakah template ini membutuhkan npm atau build step?</span>
+                    <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </button>
+                  <div class="accordion-panel" id="accPanel2">
+                    Tidak. Semua halaman menggunakan HTML5, CSS3, dan Vanilla JS murni sehingga bisa langsung dibuka di browser.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div><h2 class="card-title">Skeleton Loader, Spinner &amp; Empty State</h2><p class="card-subtitle">Status pemuatan data dan tampilan saat data kosong</p></div>
+            </div>
+            <div class="card-body stack-md">
+              <div class="skeleton-card-row" aria-label="Contoh skeleton loader">
+                <div class="skeleton skeleton-avatar"></div>
+                <div class="stack-sm" style="flex:1;gap:8px;">
+                  <div class="skeleton skeleton-line"></div>
+                  <div class="skeleton skeleton-line skeleton-line-sm"></div>
+                </div>
+              </div>
+              <div class="flex-wrap" style="gap:var(--space-4);">
+                <span class="spinner" aria-label="Memuat"></span>
+                <button type="button" class="btn btn-primary btn-sm" disabled>
+                  <span class="spinner spinner-sm" aria-hidden="true"></span>
+                  Menyimpan...
+                </button>
+              </div>
+              <div class="empty-state">
+                <div class="empty-state-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </div>
+                <h3 class="empty-state-title">Tidak ada data ditemukan</h3>
+                <p class="empty-state-desc">Coba ubah kata kunci pencarian atau reset filter untuk melihat semua hasil.</p>
+                <button type="button" class="btn btn-secondary btn-sm" data-toast="Filter berhasil direset.">Reset Filter</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Extended Catalog: Avatar Group, Drawer, Copy, Pagination -->
+        <section class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div><h2 class="card-title">Avatar &amp; Avatar Group</h2><p class="card-subtitle">Ukuran avatar, indikator status, dan grup anggota tim</p></div>
+            </div>
+            <div class="card-body stack-md">
+              <div class="flex-wrap" style="gap:var(--space-4);">
+                <span class="avatar-wrap">
+                  <span class="avatar avatar-sm">AN</span>
+                  <span class="avatar-status avatar-status-online" aria-label="Online"></span>
+                </span>
+                <span class="avatar-wrap">
+                  <span class="avatar">SW</span>
+                  <span class="avatar-status avatar-status-warning" aria-label="Sibuk"></span>
+                </span>
+                <span class="avatar-wrap">
+                  <span class="avatar avatar-lg">RP</span>
+                  <span class="avatar-status avatar-status-offline" aria-label="Offline"></span>
+                </span>
+              </div>
+              <div class="flex-wrap" style="gap:var(--space-3);">
+                <div class="avatar-group" aria-label="Anggota tim">
+                  <span class="avatar avatar-sm">AN</span>
+                  <span class="avatar avatar-sm">SW</span>
+                  <span class="avatar avatar-sm">RP</span>
+                  <span class="avatar avatar-sm">NK</span>
+                  <span class="avatar avatar-sm avatar-more">+4</span>
+                </div>
+                <span class="form-hint">8 anggota aktif</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div><h2 class="card-title">Drawer, Copy Field &amp; Pagination</h2><p class="card-subtitle">Panel geser kanan, salin ke clipboard, dan navigasi halaman</p></div>
+            </div>
+            <div class="card-body stack-md">
+              <div>
+                <button type="button" class="btn btn-outline-primary" data-drawer-open="demoDrawer">Buka Drawer Panel</button>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="apiKeyField">Copy-to-Clipboard (API Key Demo)</label>
+                <div class="copy-field">
+                  <input type="text" id="apiKeyField" class="form-input" value="nx_live_demo_9f2a4c8e1b7d" readonly>
+                  <button type="button" class="btn btn-secondary" data-copy-target="apiKeyField">Salin</button>
+                </div>
+              </div>
+              <div>
+                <nav class="pagination" aria-label="Contoh paginasi">
+                  <button type="button" class="page-btn" disabled>Sebelumnya</button>
+                  <button type="button" class="page-btn active" aria-current="page">1</button>
+                  <button type="button" class="page-btn">2</button>
+                  <button type="button" class="page-btn">3</button>
+                  <button type="button" class="page-btn">Berikutnya</button>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Extended Catalog: Timeline, Range Slider, Tag Input, Star Rating -->
+        <section class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div><h2 class="card-title">Timeline</h2><p class="card-subtitle">Alur riwayat status atau pelacakan proses vertikal</p></div>
+            </div>
+            <div class="card-body">
+              <ul class="timeline">
+                <li class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <p class="timeline-title">Pesanan diterima</p>
+                  <p class="timeline-desc">19 Des 2026 &bull; 09.15 WIB</p>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <p class="timeline-title">Pembayaran terkonfirmasi</p>
+                  <p class="timeline-desc">19 Des 2026 &bull; 09.22 WIB</p>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-dot timeline-dot-muted" aria-hidden="true"></span>
+                  <p class="timeline-title">Sedang dalam pengiriman</p>
+                  <p class="timeline-desc">Menunggu pembaruan kurir</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div><h2 class="card-title">Range Slider, Tag Input &amp; Rating</h2><p class="card-subtitle">Kontrol nilai, input label bebas, dan rating bintang interaktif</p></div>
+            </div>
+            <div class="card-body stack-md">
+              <div class="form-group">
+                <div class="range-header">
+                  <label class="form-label" for="demoRange">Batas Diskon</label>
+                  <span class="range-value" id="demoRangeValue">35%</span>
+                </div>
+                <input type="range" id="demoRange" class="range-slider" min="0" max="100" value="35" data-range-slider data-range-output="demoRangeValue" data-range-suffix="%">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="demoTagField">Tag / Chip Input (tekan Enter)</label>
+                <div class="tag-input-box" data-tag-input>
+                  <input type="hidden" name="labels" value="Biru,Clean">
+                  <span class="select-chip" data-tag-value="Biru">Biru<button type="button" class="select-chip-remove" aria-label="Hapus Biru">&times;</button></span>
+                  <span class="select-chip" data-tag-value="Clean">Clean<button type="button" class="select-chip-remove" aria-label="Hapus Clean">&times;</button></span>
+                  <input type="text" id="demoTagField" class="tag-input-field" placeholder="Tambah tag...">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <span class="form-label">Star Rating</span>
+                <div class="rating-row">
+                  <div class="star-rating" data-star-rating data-rating-value="4" data-rating-output="demoRatingScore" role="group" aria-label="Pilih rating bintang">
+                    <button type="button" class="star-btn" aria-label="1 bintang"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></button>
+                    <button type="button" class="star-btn" aria-label="2 bintang"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></button>
+                    <button type="button" class="star-btn" aria-label="3 bintang"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></button>
+                    <button type="button" class="star-btn" aria-label="4 bintang"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></button>
+                    <button type="button" class="star-btn" aria-label="5 bintang"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></button>
+                  </div>
+                  <span class="range-value" id="demoRatingScore">4 / 5</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <span>&copy; 2026 NandX Blue Dashboard. Semua hak dilindungi.</span>
+        <span>Versi Template 1.0</span>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Demo Modal -->
+  <div class="modal-backdrop" id="demoModal" role="dialog" aria-modal="true" aria-labelledby="demoModalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 class="modal-title" id="demoModalTitle">Contoh Modal Dialog</h2>
+        <button type="button" class="btn-icon-sm" data-modal-close aria-label="Tutup modal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="form-hint">Gunakan komponen modal ini sebagai pengganti <code>alert()</code> atau <code>confirm()</code> bawaan browser. Tekan <code>Esc</code> atau klik di luar modal untuk menutup.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-modal-close>Tutup</button>
+        <button type="button" class="btn btn-primary" data-modal-close data-toast="Aksi dikonfirmasi!">Konfirmasi</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Demo Drawer Panel -->
+  <div class="drawer-backdrop" data-drawer-backdrop="demoDrawer" aria-hidden="true"></div>
+  <aside class="drawer" id="demoDrawer" role="dialog" aria-modal="true" aria-labelledby="demoDrawerTitle">
+    <div class="drawer-header">
+      <h2 class="drawer-title" id="demoDrawerTitle">Filter Lanjutan</h2>
+      <button type="button" class="btn-icon-sm" data-drawer-close aria-label="Tutup drawer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+    <div class="drawer-body stack-md">
+      <p class="form-hint">Gunakan panel Drawer untuk menampilkan detail cepat, formulir samping, atau filter lanjutan tanpa berpindah halaman.</p>
+      <div class="form-group">
+        <label class="form-label" for="drawerKeyword">Kata Kunci</label>
+        <input type="text" id="drawerKeyword" class="form-input" placeholder="Mis. Paket Bisnis">
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="drawerStatus">Status</label>
+        <select id="drawerStatus" class="form-select">
+          <option>Semua Status</option>
+          <option>Aktif</option>
+          <option>Menunggu</option>
+          <option>Selesai</option>
+        </select>
+      </div>
+    </div>
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-secondary" data-drawer-close>Batal</button>
+      <button type="button" class="btn btn-primary" data-drawer-close data-toast="Filter drawer diterapkan.">Terapkan</button>
+    </div>
+  </aside>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
